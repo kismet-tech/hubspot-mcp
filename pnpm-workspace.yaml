@@ -1,0 +1,7 @@
+allowBuilds:
+  protobufjs: true
+# KIS-19540: strict dependency-script policy. pnpm runs install scripts only
+# for explicitly listed packages; everything else is blocked. protobufjs is
+# the sole approval: its postinstall only prints a compatibility warning
+# (verified against the npm archive integrity for 7.5.4). Do not broaden
+# this list without the same check.
